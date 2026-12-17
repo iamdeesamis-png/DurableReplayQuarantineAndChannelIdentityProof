@@ -1,0 +1,13 @@
+{
+  "ceremony": "NO_GO_UNCHANGED",
+  "channels_enrolled": 0,
+  "execution_enabled": false,
+  "live_quarantine_registry": {
+    "entries": 0,
+    "state": "EMPTY"
+  },
+  "live_replay_records": 0,
+  "production": "BLOCKED_L0",
+  "schema": "Repo41LiveEvaluation/1",
+  "verdict": "NO_GO"
+}

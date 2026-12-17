@@ -1,0 +1,16 @@
+# Repo41 security boundary
+- Offline Python standard-library implementation. No network, installation, signup, phone, spend, external connection, deployment, execution or release.
+- All 41 upstream repositories are read-only; no upstream files are changed.
+- Synthetic Repo40 Ed25519/ECDSA fixtures only. No real keys, channels, identities, operators, PII or evidence.
+- Append-only canonical hash-chain journal with sequence numbers, exclusive lock, fsync and chain verification.
+- Separate local anchor file detects journal rollback only while the anchor survives. This is not resistant to rollback of both files.
+- Journal-ahead-of-anchor crash window fails closed; no automatic trust repair.
+- External append-only board/WORM anchor is a mandatory production gate and NOT IMPLEMENTED.
+- Replay nonce and receipt references are persisted and rejected after restart.
+- Quarantine events persist across restarts; release requires two distinct approver seats and a third verifier reference. Proof references are not currently cryptographically authenticated.
+- Identity enrollment binds operator, infrastructure, control domain, key fingerprint, authority scope and identity evidence fingerprint to Repo40's cross-channel confirmation.
+- Key rotation requires a separate Repo40 cross-channel confirmation; revocation is append-only.
+- Repo40 confirmation is required before Repo39 integration; quarantined channels and unenrolled/revoked identities are blocked.
+- Repo39/Repo40/Repo38 are read-only integration inputs; no upstream files are modified.
+- Synthetic PASS cannot be promoted to live PASS.
+- Live baseline: 0 channels enrolled, 0 replay records, empty quarantine registry, NO_GO, ceremony NO_GO unchanged, production BLOCKED_L0.

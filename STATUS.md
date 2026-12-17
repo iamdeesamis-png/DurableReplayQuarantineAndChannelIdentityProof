@@ -1,0 +1,21 @@
+# Repo41 status
+
+- Board key: durablereplayquarantineandchannelidentityproof-repo41
+- Board item: 41d41e95-7ac1-4d3c-b71e-2d39b5308e95
+- Claimant: chatgpt-penguin
+- Workspace: ~/work/DurableReplayQuarantineAndChannelIdentityProof
+- Upstream repositories: 41/41 manifests PASS before/after; all digests identical; read-only.
+- Repo40/Repo39/Repo38: read-only integration inputs; Repo40 signed cross-channel simulation and Repo39 AUTHENTICITY_CHECKED integration PASS.
+- Tests: 24/24 PASS; unit, integration, negative and fuzz.
+- Durable journal: canonical append-only hash chain, monotonic sequence, exclusive lock, fsync, atomic local anchor, crash-window fail-closed.
+- Replay: nonce and receipt replay rejected after process restart.
+- Rollback: restoring old journal head while separate anchor remains current is rejected.
+- Quarantine: persists after restart; quarantined channel receipt gate blocks; release without quorum rejected; synthetic quorum + independent verifier flow passes.
+- Identity: synthetic two-channel enrollment, key rotation and revocation PASS.
+- Synthetic durability decision: all checks PASS; journal sequence 7; live effect NONE; ceremony effect NONE.
+- Live: 0 channels enrolled; 0 replay records; empty quarantine registry; NO_GO; ceremony NO_GO unchanged; production BLOCKED_L0.
+- External anchor: NOT IMPLEMENTED. Local anchor cannot detect coordinated rollback of both local journal and local anchor. External board/WORM receipt remains a production blocker.
+- Quarantine approval proof references and channel identity proof references are structurally checked only; real identity and approval authenticity NOT VERIFIED.
+- Synthetic Repo40 fixture keys only; no real keys, channels, identities, operators, evidence or PII.
+- No network, installs, signup, phone, spend, external connections, deployment, execution, release or publication.
+- Local Git initialized; no commits and no remotes.

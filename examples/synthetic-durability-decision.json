@@ -1,0 +1,19 @@
+{
+  "ceremony_effect": "NONE",
+  "journal_integrity_pass": true,
+  "journal_sequence": 7,
+  "live_effect": "NONE",
+  "production": "BLOCKED_L0",
+  "quarantine_persisted_after_restart": true,
+  "quarantine_release_persisted": true,
+  "release_with_two_approvals_and_independent_verifier_passed": true,
+  "release_without_quorum_rejected": true,
+  "restart_integrity_pass": true,
+  "restart_replay_rejected": true,
+  "rollback_to_old_chain_head_rejected": true,
+  "schema": "Repo41SyntheticDurabilityDecision/1",
+  "synthetic": true,
+  "synthetic_channel_identity_enrollment_passed": true,
+  "synthetic_identity_revocation_passed": true,
+  "synthetic_key_rotation_passed": true
+}

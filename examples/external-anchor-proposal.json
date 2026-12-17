@@ -1,0 +1,11 @@
+{
+  "external_anchor_required": true,
+  "external_anchor_status": "NOT_SUBMITTED",
+  "journal_head": "0000000000000000000000000000000000000000000000000000000000000000",
+  "journal_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "local_anchor_sequence": 0,
+  "production_assurance": false,
+  "proposal_digest": "92f6e215fb3ed1db84c36edb7a66d2e60722f24ee6f7b9676adbacb01a2d31ec",
+  "schema": "Repo41ExternalAnchorProposal/1",
+  "sequence": 0
+}

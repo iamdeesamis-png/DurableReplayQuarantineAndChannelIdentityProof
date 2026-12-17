@@ -1,0 +1,29 @@
+test_anchor_digest_tampering_rejected (test_repo41.Repo41Tests.test_anchor_digest_tampering_rejected) ... ok
+test_append_hash_chain_and_monotonic_counter (test_repo41.Repo41Tests.test_append_hash_chain_and_monotonic_counter) ... ok
+test_chain_corruption_rejected (test_repo41.Repo41Tests.test_chain_corruption_rejected) ... ok
+test_counter_regression_rejected (test_repo41.Repo41Tests.test_counter_regression_rejected) ... ok
+test_fuzz_malformed_anchor_records_fail_closed (test_repo41.Repo41Tests.test_fuzz_malformed_anchor_records_fail_closed) ... ok
+test_fuzz_malformed_quorum_fail_closed (test_repo41.Repo41Tests.test_fuzz_malformed_quorum_fail_closed) ... ok
+test_identity_enrollment_requires_repo40_cross_channel_confirmation (test_repo41.Repo41Tests.test_identity_enrollment_requires_repo40_cross_channel_confirmation) ... ok
+test_identity_enrollment_two_channel_pass (test_repo41.Repo41Tests.test_identity_enrollment_two_channel_pass) ... ok
+test_identity_substitution_rejected (test_repo41.Repo41Tests.test_identity_substitution_rejected) ... ok
+test_journal_ahead_anchor_crash_window_fail_closed (test_repo41.Repo41Tests.test_journal_ahead_anchor_crash_window_fail_closed) ... ok
+test_key_rotation_and_revocation_append_events (test_repo41.Repo41Tests.test_key_rotation_and_revocation_append_events) ... ok
+test_key_rotation_requires_cross_channel_evidence (test_repo41.Repo41Tests.test_key_rotation_requires_cross_channel_evidence) ... ok
+test_live_evaluation_exact (test_repo41.Repo41Tests.test_live_evaluation_exact) ... ok
+test_old_chain_head_rollback_rejected (test_repo41.Repo41Tests.test_old_chain_head_rollback_rejected) ... ok
+test_quarantine_persists_after_restart (test_repo41.Repo41Tests.test_quarantine_persists_after_restart) ... ok
+test_quarantine_release_persists_after_restart (test_repo41.Repo41Tests.test_quarantine_release_persists_after_restart) ... ok
+test_release_same_approver_twice_rejected (test_repo41.Repo41Tests.test_release_same_approver_twice_rejected) ... ok
+test_release_verifier_must_be_independent (test_repo41.Repo41Tests.test_release_verifier_must_be_independent) ... ok
+test_release_without_quorum_rejected (test_repo41.Repo41Tests.test_release_without_quorum_rejected) ... ok
+test_replay_rejected_after_restart (test_repo41.Repo41Tests.test_replay_rejected_after_restart) ... ok
+test_repo40_channel_set_substitution_rejected (test_repo41.Repo41Tests.test_repo40_channel_set_substitution_rejected) ... ok
+test_repo40_receipt_blocked_when_channel_quarantined_after_restart (test_repo41.Repo41Tests.test_repo40_receipt_blocked_when_channel_quarantined_after_restart) ... ok
+test_repo40_repo41_repo39_intake_integration (test_repo41.Repo41Tests.test_repo40_repo41_repo39_intake_integration) ... ok
+test_synthetic_durability_simulation (test_repo41.Repo41Tests.test_synthetic_durability_simulation) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.081s
+
+OK

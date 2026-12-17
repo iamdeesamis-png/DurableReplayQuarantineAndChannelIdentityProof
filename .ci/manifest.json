@@ -1,0 +1,37 @@
+{
+  "name": "Repo41 durable replay quarantine and channel identity CI",
+  "version": 1,
+  "runtime": "Python standard library",
+  "network": false,
+  "package_install": false,
+  "upstream_write": false,
+  "real_channels_keys_identities": false,
+  "production_execution": false,
+  "external_anchor": "NOT_IMPLEMENTED",
+  "live_baseline": {
+    "channels_enrolled": 0,
+    "live_replay_records": 0,
+    "live_quarantine_entries": 0,
+    "verdict": "NO_GO",
+    "ceremony": "NO_GO_UNCHANGED",
+    "production": "BLOCKED_L0"
+  },
+  "synthetic_expected": {
+    "restart_replay_rejected": true,
+    "rollback_to_old_chain_head_rejected": true,
+    "quarantine_persisted_after_restart": true,
+    "release_without_quorum_rejected": true,
+    "synthetic_identity_enrollment_rotation_revocation": "PASS",
+    "live_effect": "NONE",
+    "ceremony_effect": "NONE",
+    "production": "BLOCKED_L0"
+  },
+  "commands": [
+    "python3 -m compileall -q cpp tests cpp_sim_repo40.py",
+    "python3 -m unittest discover -s tests -v",
+    "python3 -m cpp live-evaluate",
+    "python3 -m cpp verify-live-store",
+    "python3 -m cpp checkpoint-proposal",
+    "python3 -m cpp simulate"
+  ]
+}

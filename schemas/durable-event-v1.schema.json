@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","$id":"Repo41DurableEvent/1","type":"object","required":["sequence","previous_digest","event","event_digest"],"properties":{"sequence":{"type":"integer","minimum":1},"previous_digest":{"type":"string","pattern":"^[0-9a-f]{64}$"},"event":{"type":"object"},"event_digest":{"type":"string","pattern":"^[0-9a-f]{64}$"}}}
